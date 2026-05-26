@@ -1,0 +1,16 @@
+# CI/CD Pipeline with Docker and GitHub Actions
+
+Automated pipeline that runs tests, builds a Docker image, and pushes to AWS ECR on every push to main.
+
+## Pipeline Flow
+push to main -> GitHub Actions -> pytest -> Docker build -> Push to AWS ECR
+
+## Stack
+- Python 3.12 + Flask + Gunicorn
+- Docker
+- GitHub Actions
+- AWS ECR
+- AWS DynamoDB
+
+## Author
+Arpit Sehrawat | @TechnoDream956
