@@ -12,5 +12,11 @@ push to main -> GitHub Actions -> pytest -> Docker build -> Push to AWS ECR
 - AWS ECR
 - AWS DynamoDB
 
-## Author
-Arpit Sehrawat | @TechnoDream956
+## AAuthor
+
+Arpit Sehrawat — @TechnoDream956
+
+Bennett University
+
+AI • Cloud • Backend • Full-Stack Development
+
